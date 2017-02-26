@@ -2,15 +2,6 @@ Install OJS with GIT
 
     git clone git://github.com/pkp/ojs.git
 
-Using Git development source
-
-    
-    git checkout ojs-stable-x_x_x
-    cd lib/pkp
-    git checkout ojs-stable-x_x_x
-    cd ../..
-    
-
 Checkout submodules and copy default configuration :
 
     git submodule update --init --recursive
@@ -22,6 +13,13 @@ Install or update dependencies via Composer:
 # if you don't already have Composer installed:
     curl -sS https://getcomposer.org/installer | php
     php composer.phar update
+
+Change at the latest version stable
+    
+    git checkout ojs-stable-x_x_x
+    cd lib/pkp
+    git checkout ojs-stable-x_x_x
+    cd ../..
 
 2. Make the following files and directories (and their contents)
 	   writeable (i.e., by changing the owner or permissions with chown or
