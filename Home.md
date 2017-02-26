@@ -4,10 +4,12 @@ Install OJS with GIT
 
 Using Git development source
 
-    git checkout ojs-3_0_2
+    
+    git checkout ojs-stable-x_x_x
     cd lib/pkp
-    git checkout ojs-3_0_2
-    cd ../ ..
+    git checkout ojs-stable-x_x_x
+    cd ../..
+    
 
 Checkout submodules and copy default configuration :
 
