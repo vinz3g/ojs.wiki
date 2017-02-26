@@ -1,6 +1,9 @@
 Install OJS with GIT
+
     git clone git://github.com/pkp/ojs.git
+
 Using Git development source
+
     git checkout ojs-3_0_2
     cd lib/pkp
     git checkout ojs-3_0_2
